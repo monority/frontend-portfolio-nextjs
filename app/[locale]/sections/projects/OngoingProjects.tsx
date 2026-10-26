@@ -8,7 +8,7 @@ const ONGOING_PROJECTS = [
         id: "lumen",
         name: "Lumen",
         accent: "#7dd3fc",
-        href: "https://luma-elevenz.vercel.app/",
+        href: "https://lumen-stable.vercel.app/",
         description: {
             fr: "Un site pour visualiser l'espace, ses volumes et ses ambiances.",
             en: "A site for visualising space, its volumes and its atmospheres.",
