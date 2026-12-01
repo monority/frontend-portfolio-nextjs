@@ -19,4 +19,4 @@ Personal site. Contact messaging is optional and depends on Supabase configurati
 
 ## License
 
-Copyright Ronan Chenu. All rights reserved.
+Copyright (c) 2026 Ronan Chenu. All rights reserved. See LICENSE.
