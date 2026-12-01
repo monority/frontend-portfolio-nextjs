@@ -1,27 +1,22 @@
-# Portfolio — Ronan Chenu
+# Portfolio
 
-Personal portfolio. Bilingual (FR/EN), dark mode, animated.
+Personal portfolio for Ronan Chenu. Built with Next.js App Router and available in French and English.
 
-**Live:** [ronanchenu.vercel.app](https://ronanchenu.vercel.app)
+Live site: https://ronanchenu.vercel.app
 
-## Stack
+## What it does
 
-- Next.js 16 App Router + React 19 + TypeScript
-- `next-intl` — FR / EN
-- Motion + GSAP + Lenis
-- Supabase — optional contact messaging
+- Bilingual routes under `/{locale}`.
+- Home page organised in sections: introduction, about, projects, and creations.
+- Shared interface components used across pages.
+- Optional contact messaging backed by Supabase.
+- Dark mode with system preference detection.
+- Animated transitions and scrolling.
 
-## Features
+## Scope
 
-- Bilingual portfolio routes under `/{locale}`
-- Section-based home page (hero, about, projects, creations…)
-- Shared UI component system (`app/components/ui`)
-- Optional contact messaging flow (visitor + admin views)
-- Dark mode toggle with system preference detection
+Personal site. Contact messaging is optional and depends on Supabase configuration. The rest of the site is static content.
 
+## License
 
-
-
-## Copyright
-
-Monority - Ronan Chenu
+Copyright Ronan Chenu. All rights reserved.
